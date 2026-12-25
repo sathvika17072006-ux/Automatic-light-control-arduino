@@ -45,13 +45,15 @@ The Arduino reads the analog value from the LDR sensor every 500 milliseconds. W
 4. Observe the corresponding LED status and Serial Monitor readings.
 
 ## Wokwi Simulation Link
-Paste your Wokwi project link here.
+https://wokwi.com/projects/484395340235694081
 
 ## Project Files
-- `sketch.ino` – Arduino source code.
-- `diagram.json` – Circuit configuration.
-- `wiring-diagram.png` – Circuit diagram.
-- `output.png` – Simulation output.
+
+- `sketch.ino` – Arduino source code for automatic LED control.
+- `diagram.json` – Wokwi circuit configuration and wiring connections.
+- `wiring_diagram.png` – Screenshot of the circuit connections.
+- `simulation_output.png` – Simulation output 
+
 
 ## Conclusion
 The simulation successfully demonstrates automatic LED control based on light intensity using an Arduino and an LDR sensor.
